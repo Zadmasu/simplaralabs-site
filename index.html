@@ -10,16 +10,18 @@
 <meta property="og:description" content="Simplara Labs is a software development studio. We design, build and manage mobile apps, websites and custom software, and integrate AI where it delivers a better result.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://simplaralabs.com/">
+<meta name="theme-color" content="#1F3BFF">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-header">
-  <a class="brand" href="#top" id="top"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#FFD60A"/><rect x="1.5" y="1.5" width="29" height="29" fill="none" stroke="#0B0B0B" stroke-width="3"/><path d="M21.5 11.5c-1.2-1.6-3-2.5-5.3-2.5-3 0-5 1.5-5 3.700 0 5 10.600 2.300 10.600 7.300 0 2.300-2.200 3.900-5.400 3.900-2.600 0-4.700-1-6-2.900" fill="none" stroke="#0B0B0B" stroke-width="3.200" stroke-linecap="square"/></svg><span>SIMPLARA LABS</span></a>
+<div class="top" id="top">
+<header class="site-header wrap">
+  <a class="brand" href="#top"><span class="logo" aria-hidden="true"></span>Simplara Labs</a>
   <nav class="site-nav" aria-label="Main">
     <a href="#work">Work</a>
     <a href="#process">Process</a>
@@ -27,104 +29,108 @@
     <a class="cta" href="#contact">Email us</a>
   </nav>
 </header>
-<main id="main">
-<section class="hero">
+<section class="hero wrap">
+  <p class="eyebrow">Software development studio</p>
   <h1>Simple solutions for the tasks you do <span class="mark">every day.</span></h1>
   <div class="hero-row">
     <p>Simplara Labs is a software development studio. We design, build and manage apps, websites and custom software, and integrate AI where it delivers a better result.</p>
-    <a class="btn" href="#contact">Start a project
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="btn" href="#contact">Start a project</a>
   </div>
 </section>
-
-<section class="services" id="work" aria-label="How we can help">
-  <div class="service">
-    <span class="num">01</span>
-    <h2>“We have an idea for an app.”</h2>
-    <p>We take it from a sketch to the App Store and Google Play.</p>
-  </div>
-  <div class="service">
-    <span class="num">02</span>
-    <h2>“Our team repeats the same task every day.”</h2>
-    <p>We build software that does it for them.</p>
-  </div>
-  <div class="service">
-    <span class="num">03</span>
-    <h2>“Our data is collected but never used.”</h2>
-    <p>We turn it into reports and answers people can act on.</p>
-  </div>
-  <div class="service is-accent">
-    <span class="num">04</span>
-    <h2>“Our current software is holding us back.”</h2>
-    <p>We rebuild or extend it, and integrate AI where it delivers a better result.</p>
+</div>
+<main id="main">
+<section class="section wrap" id="work">
+  <h2 class="title rv">Sound familiar?</h2>
+  <div class="cards">
+    <div class="card rv">
+      <h3>“We have an idea for an app.”</h3>
+      <p>We take it from a sketch to the App Store and Google Play.</p>
+    </div>
+    <div class="card rv">
+      <h3>“Our team repeats the same task every day.”</h3>
+      <p>We build software that does it for them.</p>
+    </div>
+    <div class="card rv">
+      <h3>“Our data is collected but never used.”</h3>
+      <p>We turn it into reports and answers people can act on.</p>
+    </div>
+    <div class="card rv">
+      <h3>“Our current software is holding us back.”</h3>
+      <p>We rebuild or extend it, and integrate AI where it delivers a better result.</p>
+    </div>
   </div>
 </section>
 
 <section class="process" id="process">
-  <h2 class="section-title">Find it. Build it. Run it.</h2>
-  <div class="phases">
-    <div class="phase">
-      <h3>Find</h3>
-      <p>We make sure the problem is worth solving, and agree the simplest way to solve it.</p>
-      <ol class="steps">
-        <li><span class="n">01</span><span><strong>Discovery call</strong><span>We learn your business and the task that wastes the most time.</span></span></li>
-        <li><span class="n">02</span><span><strong>Assessment</strong><span>We check your data and systems, and weigh the time saved against the cost.</span></span></li>
-        <li><span class="n">03</span><span><strong>Proposal</strong><span>Scope, price, timeline and ownership, agreed in writing.</span></span></li>
-      </ol>
-    </div>
-    <div class="phase">
-      <h3>Build</h3>
-      <p>You see it working early, on your own examples, before the full build begins.</p>
-      <ol class="steps">
-        <li><span class="n">04</span><span><strong>Design</strong><span>We map the workflow and design every screen or conversation.</span></span></li>
-        <li><span class="n">05</span><span><strong>Prototype</strong><span>A small working version, tested on your real examples.</span></span></li>
-        <li><span class="n">06</span><span><strong>Development</strong><span>The full product, connected to your systems, with AI where it helps.</span></span></li>
-        <li><span class="n">07</span><span><strong>Testing</strong><span>Accuracy, edge cases, security and privacy, all checked.</span></span></li>
-        <li><span class="n">08</span><span><strong>Your review</strong><span>Your own staff try it, and we fix what they find.</span></span></li>
-      </ol>
-    </div>
-    <div class="phase">
-      <h3>Run</h3>
-      <p>Launch is the start. We stay to keep it working and make it better.</p>
-      <ol class="steps">
-        <li><span class="n">09</span><span><strong>Launch</strong><span>Published to the app stores, or switched on inside your systems.</span></span></li>
-        <li><span class="n">10</span><span><strong>Training and handover</strong><span>Your team learns it. You receive the documentation and accounts.</span></span></li>
-        <li><span class="n">11</span><span><strong>Monitoring and support</strong><span>We watch how it performs and fix problems quickly.</span></span></li>
-        <li><span class="n">12</span><span><strong>Improvement</strong><span>We review results with you and add the next task.</span></span></li>
-      </ol>
+  <div class="section wrap">
+    <h2 class="title rv">Find it. Build it. Run it.</h2>
+    <div class="phases">
+      <div class="phase rv">
+        <span class="big" aria-hidden="true">1</span>
+        <h3>Find</h3>
+        <p>We make sure the problem is worth solving, and agree the simplest way to solve it.</p>
+        <ol class="steps">
+          <li><span class="n">01</span><span><strong>Discovery call</strong><span>We learn your business and the task that wastes the most time.</span></span></li>
+          <li><span class="n">02</span><span><strong>Assessment</strong><span>We check your data and systems, and weigh the time saved against the cost.</span></span></li>
+          <li><span class="n">03</span><span><strong>Proposal</strong><span>Scope, price, timeline and ownership, agreed in writing.</span></span></li>
+        </ol>
+      </div>
+      <div class="phase rv">
+        <span class="big" aria-hidden="true">2</span>
+        <h3>Build</h3>
+        <p>You see it working early, on your own examples, before the full build begins.</p>
+        <ol class="steps">
+          <li><span class="n">04</span><span><strong>Design</strong><span>We map the workflow and design every screen or conversation.</span></span></li>
+          <li><span class="n">05</span><span><strong>Prototype</strong><span>A small working version, tested on your real examples.</span></span></li>
+          <li><span class="n">06</span><span><strong>Development</strong><span>The full product, connected to your systems, with AI where it helps.</span></span></li>
+          <li><span class="n">07</span><span><strong>Testing</strong><span>Accuracy, edge cases, security and privacy, all checked.</span></span></li>
+          <li><span class="n">08</span><span><strong>Your review</strong><span>Your own staff try it, and we fix what they find.</span></span></li>
+        </ol>
+      </div>
+      <div class="phase rv">
+        <span class="big" aria-hidden="true">3</span>
+        <h3>Run</h3>
+        <p>Launch is the start. We stay to keep it working and make it better.</p>
+        <ol class="steps">
+          <li><span class="n">09</span><span><strong>Launch</strong><span>Published to the app stores, or switched on inside your systems.</span></span></li>
+          <li><span class="n">10</span><span><strong>Training and handover</strong><span>Your team learns it. You receive the documentation and accounts.</span></span></li>
+          <li><span class="n">11</span><span><strong>Monitoring and support</strong><span>We watch how it performs and fix problems quickly.</span></span></li>
+          <li><span class="n">12</span><span><strong>Improvement</strong><span>We review results with you and add the next task.</span></span></li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
 
 <section class="focus" aria-labelledby="focus-title">
-  <p class="eyebrow" id="focus-title">WHERE WE FOCUS</p>
-  <ul class="focus-list">
-    <li>Events</li>
-    <li>Entertainment</li>
-    <li>Hospitality</li>
-    <li>Data and insights</li>
-  </ul>
+  <p class="eyebrow wrap" id="focus-title">Where we focus</p>
+  <div class="marquee"><ul><li>Events</li><li>Entertainment</li><li>Hospitality</li><li>Data and insights</li></ul><ul aria-hidden="true"><li>Events</li><li>Entertainment</li><li>Hospitality</li><li>Data and insights</li></ul></div>
 </section>
 
-<section class="rules" id="rules">
-  <h2 class="section-title">Four rules we work by.</h2>
+<section class="section wrap" id="rules">
+  <h2 class="title rv">Four rules we work by.</h2>
   <ol class="rules-list">
-    <li><strong>AI only where it helps.</strong><span>Not every problem needs it. We add AI when it makes the software simpler, and say so when it would not.</span></li>
-    <li><strong>Working software first.</strong><span>You try a real version on your own examples early, not a slideshow.</span></li>
-    <li><strong>People approve what matters.</strong><span>Money, legal wording and complaints always go to a person.</span></li>
-    <li><strong>Your data stays yours.</strong><span>Used only to run your software. We name every outside service that touches it.</span></li>
+    <li class="rv"><span class="k">RULE 1</span><strong>AI only where it helps.</strong><span>Not every problem needs it. We add AI when it makes the software simpler, and say so when it would not.</span></li>
+    <li class="rv"><span class="k">RULE 2</span><strong>Working software first.</strong><span>You try a real version on your own examples early, not a slideshow.</span></li>
+    <li class="rv"><span class="k">RULE 3</span><strong>People approve what matters.</strong><span>Money, legal wording and complaints always go to a person.</span></li>
+    <li class="rv"><span class="k">RULE 4</span><strong>Your data stays yours.</strong><span>Used only to run your software. We name every outside service that touches it.</span></li>
   </ol>
 </section>
 
 <section class="contact" id="contact">
-  <h2>What should run itself?</h2>
-  <p>Tell us in a few lines. You get a straight answer on how we would build it.</p>
-  <a class="btn" href="mailto:admin@simplaralabs.com">admin@simplaralabs.com</a>
+  <div class="wrap">
+    <h2 class="rv">What should run itself?</h2>
+    <p>Tell us in a few lines. You get a straight answer on how we would build it.</p>
+    <a class="btn" href="mailto:admin@simplaralabs.com">admin@simplaralabs.com</a>
+  </div>
 </section>
 </main>
 <footer class="site-footer">
-  <span>© 2026 Simplara Labs LLC · 522 W Riverside Ave, # 7741, Spokane, WA 99201</span>
-  <a href="privacy.html">Privacy Policy</a>
+  <div class="wrap">
+    <span>© 2026 Simplara Labs LLC · 522 W Riverside Ave, # 7741, Spokane, WA 99201</span>
+    <a href="privacy.html">Privacy Policy</a>
+  </div>
 </footer>
+<script src="site.js" defer></script>
 </body>
 </html>
