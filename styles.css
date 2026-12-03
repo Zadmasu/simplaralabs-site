@@ -36,7 +36,7 @@ a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .service:nth-last-child(-n+2){border-bottom:0}
 .service.is-accent{background:var(--accent)}
 .service .num{font-family:var(--display);font-weight:700;font-size:17px}
-.service h2{font-family:var(--display);font-weight:700;font-size:34px;line-height:1.05}
+.service h2{max-width:520px;font-family:var(--display);font-weight:700;font-size:clamp(26px,2.8vw,34px);line-height:1.1}
 .service p{color:var(--body)}
 .service.is-accent p{color:var(--ink)}
 
